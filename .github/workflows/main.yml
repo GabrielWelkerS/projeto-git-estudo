@@ -1,0 +1,13 @@
+name: Minha primeira automação
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  mensagem:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Exibir mensagem
+        run: echo "Olá! Minha primeira automação está funcionando!"
