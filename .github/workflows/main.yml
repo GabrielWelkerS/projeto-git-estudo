@@ -9,7 +9,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+ 
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+        
       - name: Exibir mensagem
         run: echo "Olá! Minha primeira automação está funcionando!"
+        
       - name: Verificar README
         run: test -f README.md
+        
+     
