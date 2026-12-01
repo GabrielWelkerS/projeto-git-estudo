@@ -15,3 +15,6 @@ jobs:
 
       - name: Exibir mensagem
         run: echo "GitHub Actions funcionando!"
+
+      - name: Segunda verificacao
+        run: echo "Segunda etapa executada!"
