@@ -9,6 +9,9 @@ jobs:
   verificar:
     runs-on: ubuntu-latest
 
+    env:
+      NOME_PROJETO: "Sistema Escolar"
+
     steps:
       - name: Baixar codigo
         uses: actions/checkout@v5
@@ -18,3 +21,6 @@ jobs:
 
       - name: Segunda verificacao
         run: echo "Segunda etapa executada!"
+
+      - name: Exibir nome do projeto
+        run: echo "Projeto: $NOME_PROJETO"
