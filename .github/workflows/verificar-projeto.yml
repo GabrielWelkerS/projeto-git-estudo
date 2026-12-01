@@ -23,4 +23,4 @@ jobs:
         run: echo "Segunda etapa executada!"
 
       - name: Exibir nome do projeto
-        run: echo "Projeto: $NOME_PROJETO"
+        run: 'echo "Projeto: $NOME_PROJETO"'
