@@ -1,0 +1,17 @@
+name: Minha primeira automacao
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar codigo
+        uses: actions/checkout@v4
+
+      - name: Exibir mensagem
+        run: echo "GitHub Actions funcionando!"
