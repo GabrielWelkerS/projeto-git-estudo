@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      NOME_PROJETO: "Sistema Escolar"
+      GW: "Gabriel Welker"
 
     steps:
       - name: Baixar codigo
@@ -27,3 +27,5 @@ jobs:
           MENSAGEM: "Minha primeira variável local"
         run: 'echo "$MENSAGEM"'
         
+      - name: Diga meu nome
+        run: 'echo "Meu nome é $GW"'
