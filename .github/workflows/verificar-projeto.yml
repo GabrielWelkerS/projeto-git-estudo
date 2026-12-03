@@ -23,4 +23,7 @@ jobs:
         run: echo "Segunda etapa executada!"
 
       - name: Exibir nome do projeto
-        run: 'echo "Projeto: $NOME_PROJETO"'
+        env:
+          MENSAGEM: "Minha primeira variável local"
+        run: 'echo "$MENSAGEM"'
+        
