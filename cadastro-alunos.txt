@@ -1,0 +1,10 @@
+SISTEMA ESCOLAR
+
+Funcionalidade: Cadastro de Alunos
+
+Campos:
+- Nome
+- E-mail
+- Idade
+
+Status: Em desenvolvimento.
