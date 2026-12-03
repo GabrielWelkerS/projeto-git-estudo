@@ -1,0 +1,7 @@
+RELEASE 1.0.0
+
+- Funcionalidade de cadastro de alunos integrada.
+- Documentação revisada.
+- Versão preparada para publicação.
+
+Status: Pronta para publicação.
