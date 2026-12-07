@@ -1,0 +1,9 @@
+HOTFIX - CORRECAO URGENTE
+
+Problema identificado:
+O cadastro de alunos não estava validando corretamente o e-mail.
+
+Correção:
+Adicionar validação do formato do e-mail.
+
+Status: Corrigido.
