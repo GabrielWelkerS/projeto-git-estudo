@@ -1,0 +1,7 @@
+CORREÇÃO URGENTE
+
+Problema: Quantidade de alunos aprovados exibida incorretamente.
+
+Correção: Ajustar o cálculo do relatório de alunos.
+
+Status: Corrigido.
