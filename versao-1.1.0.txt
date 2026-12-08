@@ -1,0 +1,4 @@
+Sistema Escolar
+Versão: 1.1.0
+Nova funcionalidade: Relatório de Alunos
+Status: Em preparação
