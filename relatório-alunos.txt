@@ -1,0 +1,9 @@
+RELATÓRIO DE ALUNOS
+
+Total de alunos: 30
+
+Alunos aprovados: 25
+
+Alunos reprovados: 5
+
+Data do relatório: 08/12/2026
