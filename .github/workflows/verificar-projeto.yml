@@ -32,7 +32,7 @@ jobs:
 
       - name: Verificar secret
         env:
-          TOKE: ${{ secrets.TOKEN_ESTUDO }}
+          TOKEN: ${{ secrets.TOKEN_ESTUDO }}
         run: |
           if [ -n "$TOKEN" ]; then
             echo "Secret carregado com sucesso!"
