@@ -36,5 +36,7 @@ jobs:
         run: |
           if [ -n "$TOKEN" ]; then
             echo "Secret carregado com sucesso!"
+          else
+            echo "ERRO: Secret vazio ou indisponível!"
+            exit 1
           fi
-          
