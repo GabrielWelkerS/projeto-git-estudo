@@ -40,3 +40,4 @@ jobs:
             echo "ERRO: Secret vazio ou indisponível!"
             exit 1
           fi
+      # Testando novamente o GitHub Secret
