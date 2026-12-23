@@ -72,3 +72,13 @@ jobs:
           CODIGO=$?
           echo "Codigo de saida: $CODIGO"
           exit $CODIGO
+        
+      - name: Testar arquivo inexistente
+        continue-on-error: true
+        run: | 
+          ls ARQUIVO_INEXISTENTE.txt
+          exit 1
+
+      - name: Proxima etapa
+        run: echo "O Workflow continuou!"
+        
