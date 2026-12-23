@@ -65,3 +65,8 @@ jobs:
             echo "Nenhum arquivo encontrado!"
             exit 1
           fi
+
+      - name: Verificar codigo de saida
+        run: |
+          lsREADME.md
+          echo "Codigo de saida: $?"
