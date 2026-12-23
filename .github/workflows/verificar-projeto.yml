@@ -40,3 +40,11 @@ jobs:
             echo "ERRO: Secret vazio ou indisponível!"
             exit 1
           fi
+      - name: Verificar arquivo README
+        run: |
+          if [ -f "README.md" ]; then
+            echo "Arquivo README econtrado!"
+          else
+            echo "ERRO: README não econtrado!"
+            exit 1
+          fi
