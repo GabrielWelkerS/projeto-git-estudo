@@ -66,13 +66,6 @@ jobs:
             exit 1
           fi
 
-      - name: Verificar codigo de saida
-        run: |
-          ls ARQUIVO_INEXISTENTE.txt
-          CODIGO=$?
-          echo "Codigo de saida: $CODIGO"
-          exit $CODIGO
-        
       - name: Testar arquivo inexistente
         continue-on-error: true
         run: | 
