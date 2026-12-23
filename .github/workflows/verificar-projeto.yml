@@ -68,7 +68,7 @@ jobs:
 
       - name: Verificar codigo de saida
         run: |
-          ls README.mb
+          ls README.md
           CODIGO=$?
           echo "Codigo de saida: $CODIGO"
           exit $CODIGO
