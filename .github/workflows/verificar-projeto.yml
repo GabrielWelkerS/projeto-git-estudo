@@ -68,7 +68,7 @@ jobs:
 
       - name: Verificar codigo de saida
         run: |
-          ls README.md
+          ls ARQUIVO_INEXISTENTE.txt
           CODIGO=$?
           echo "Codigo de saida: $CODIGO"
           exit $CODIGO
