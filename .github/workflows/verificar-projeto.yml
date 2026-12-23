@@ -43,8 +43,8 @@ jobs:
       - name: Verificar arquivo README
         run: |
           if [ -f "README.md" ]; then
-            echo "Arquivo README econtrado!"
+            echo "Arquivo README encontrado!"
           else
-            echo "ERRO: README não econtrado!"
+            echo "ERRO: README não encontrado!"
             exit 1
           fi
