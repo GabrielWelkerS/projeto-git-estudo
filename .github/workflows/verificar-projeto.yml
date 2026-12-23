@@ -58,3 +58,10 @@ jobs:
             echo "ERRO: Esta faltando algum arquivo!"
             exit 1
           fi
+
+          if [ -f "README.md" ] || [ -f "ARQUIVO_TESTE.md" ]; then
+            echo "Pelo menos um arquivo existe!"
+          else
+            echo "Nenhum arquivo encontrado!"
+            exit 1
+          fi
