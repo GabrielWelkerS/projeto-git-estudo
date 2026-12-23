@@ -29,15 +29,3 @@ jobs:
         
       - name: Diga meu nome
         run: 'echo "Meu nome é $GW"'
-
-      - name: Verificar secret
-        env:
-          TOKEN: ${{ secrets.TOKEN_ESTUDO }}
-        run: |
-          if [ -n "$TOKEN" ]; then
-            echo "Secret carregado com sucesso!"
-          else
-            echo "ERRO: Secret vazio ou indisponível!"
-            exit 1
-          fi
-      # Testando novamente o GitHub Secret
