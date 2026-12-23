@@ -69,4 +69,6 @@ jobs:
       - name: Verificar codigo de saida
         run: |
           ls ARQUIVO_INEXISTENTE.txt
-          echo "Codigo de saida: $?"
+          CODIGO=$?
+          echo "Codigo de saida: $CODIGO"
+          exit $CODIGO
