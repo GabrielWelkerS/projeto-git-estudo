@@ -49,12 +49,12 @@ jobs:
             echo "ERRO: README não encontrado!"
             exit 1
           fi
-          
-      - name: Verificar arquivos obrigatórios
+
+      - name: Verificar arquivos obrigatorios
         run: |
-          if [ -f "README.md" ] && [ -f "LICENSE" ]: then 
-            echo "Todos os arquivos obrigatórios foram encontrados!"
+          if [ -f "README.md" ] && [ -f "LICENSE" ]; then
+            echo "Todos os arquivos obrigatorios foram encontrados!"
           else
-            echo "ERRO: Está faltando algum arquivo!"
+            echo "ERRO: Esta faltando algum arquivo!"
             exit 1
           fi
